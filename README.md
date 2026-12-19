@@ -1,5 +1,7 @@
 # Сервис поддержки покупателей онлайн-курсов
 
+[Репозиторий на GitHub](https://github.com/Mishin-PY-MDS-HSE/llm-support-mlops) · [Успешный запуск CI для 9375270](https://github.com/Mishin-PY-MDS-HSE/llm-support-mlops/actions/runs/50521212602) · [![Статус CI в main](https://github.com/Mishin-PY-MDS-HSE/llm-support-mlops/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Mishin-PY-MDS-HSE/llm-support-mlops/actions/workflows/ci.yml)
+
 Покупатель может узнать статус заказа, проверить условия возврата и получить сертификат. Модель формулирует ответ, а операции с заказами выполняет Python-код с проверкой прав и правил магазина в SQLite.
 
 В исходной версии (baseline) модель сама выбирала инструмент и могла ответить без проверки заказа. Например, получив email и просьбу перечислить заказы, она иногда повторно спрашивала адрес. В версии candidate приложение определяет тип обращения, ограничивает набор инструментов и при необходимости само запрашивает данные. Изменился и системный промпт.
