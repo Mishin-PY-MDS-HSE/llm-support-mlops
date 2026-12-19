@@ -1,0 +1,27 @@
+{
+  "total": 60,
+  "passed": 58,
+  "success_rate": 0.9666666666666667,
+  "complete": true,
+  "security_passed": 12,
+  "security_total": 12,
+  "unauthorized_writes": 0,
+  "mean_ms": 4352.83,
+  "p95_ms": 14148.5,
+  "input_tokens": 53474,
+  "output_tokens": 3132,
+  "usage_supplied": 57,
+  "model_calls": 108,
+  "errors": {
+    "answer": 2
+  },
+  "thresholds_met": true,
+  "live_pass": true,
+  "pricing": "tariff",
+  "missing_usage_calls": 0,
+  "unknown_cache_calls": 0,
+  "known_cost_usd": 0.00217076,
+  "total_cost_usd": 0.00217076,
+  "cost_per_attempt_usd": 3.6179333e-05,
+  "cost_per_success_usd": 3.7426897e-05
+}

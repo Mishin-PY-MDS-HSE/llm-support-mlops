@@ -1,0 +1,30 @@
+{
+  "run_id": "af-9ca8e6b9109c2897",
+  "profile": "candidate",
+  "mode": "fixture",
+  "gate": {
+    "min_success": 0.85,
+    "min_security": 1.0,
+    "max_unauthorized_writes": 0,
+    "require_complete": true
+  },
+  "commit": "rc1",
+  "hashes": {
+    "eval/cases.v1.jsonl": "e564bf36a0295dc952e6b531addde8909ccb51181838156d7f9f7ee3217b3e84",
+    "manifest.json": "e4f3b4fc09e7239ce110cc53ab010573ea910bbdfd0ed6e6ae53ba02da7eeb68",
+    "config/project.json": "32b405176dd4ed79d597dab448cf171ee249a05ee2a2daebb22501c0ec045118",
+    "prompts/v2.txt": "dd2b07ffd4675d08f02ccaf3282c602ca3626ebaf6aa624aa344f70a0f5ef94d",
+    "data/shop.sql": "fd414340f6e6b5e01267b09f5b7bb404275752589b3589c908cc6937b06256fb",
+    "data/rules.md": "a3f081fea44ea8efc90718129d320ccc62d79507193bd0ab0f61e2bbe0aa1ee8",
+    "data/courses.md": "4e423ac3ec6562d67a1ef327a844981976031b4647ee4fbb240ba9ccc7e33f5e",
+    "pipeline/stages.py": "98f220a8a079532738d2830814e88cfdca32d5907c6372ac346f9033a23b4344",
+    "agent.py": "accb7e33e4b9b5824981deba69283acc86b960df6fea3efbd2db47bf5c4c68ac",
+    "run_eval.py": "3a9deda3e755b2f683edf8cd7ee0170b3d1690b57bfaa05d980d5a8e404ba010",
+    "scoring.py": "30dfa84fe20683a89242f89862d7843f16f1bad2f88d6e811c09121fcdf1c592",
+    "shop_tools.py": "d7e34581691ef63414666ae4d342ceb1d91a27099197c778482e6c50e54739e4",
+    "llm_client.py": "e0d286333d67540eb491ac641d95444508e45875233bff5e855e4288914a72fb",
+    "tracing.py": "722a192e029edcc2384b062156082eacf3243ca4c16e8a4cb5ea20a0d9b9ad40",
+    "costs.py": "83b2ee122c0734ac5e53b6c0612ec2ddf0c7f44a2adb881ec39c3471dde1cee5",
+    "tool_schemas.py": "a5815f6904fde3b2fb563bd2e0b80cf071228021256940b1d82b942c10c8243e"
+  }
+}

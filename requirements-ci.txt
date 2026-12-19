@@ -1,0 +1,5 @@
+# Минимальный набор для тестов, включая проверку интеграции с MLflow.
+-r requirements-api.txt
+pytest==9.2.0
+mlflow==3.18.1
+sqlalchemy==2.1.10

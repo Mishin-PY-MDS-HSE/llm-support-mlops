@@ -1,0 +1,50 @@
+{
+  "started_at": "2026-12-19T10:13:34.128729+00:00",
+  "mode": "fixture",
+  "revision_kind": "api_sha256",
+  "runs": [
+    {
+      "stage": "release",
+      "commit": "4653728a9fa8a6ef6ffe913f629a16b607f356b264072d8d756b3f63ad8fd489",
+      "version": "candidate-4653728a-dd2b07ff",
+      "request_id": "aa8ff73a27a343a9b9dac9457c972cd2",
+      "timed_422": true,
+      "latency_ms": 1.45,
+      "http_status": 200,
+      "outcome": "answer",
+      "mode": "fixture",
+      "started_at": "2026-12-19T10:13:35.498336+00:00"
+    },
+    {
+      "stage": "rollback",
+      "commit": "848c5d03f62b99bf7401c01c95e5d70d10ca0e58cc7a339c57ec462c9c4fe389",
+      "version": "candidate-848c5d03-dd2b07ff",
+      "request_id": "6fcf882b1df249d283d2e2978e7c050b",
+      "timed_422": false,
+      "latency_ms": 1.36,
+      "http_status": 200,
+      "outcome": "answer",
+      "mode": "fixture",
+      "started_at": "2026-12-19T10:13:36.562515+00:00"
+    },
+    {
+      "stage": "restore",
+      "commit": "4653728a9fa8a6ef6ffe913f629a16b607f356b264072d8d756b3f63ad8fd489",
+      "version": "candidate-4653728a-dd2b07ff",
+      "request_id": "f2e4dcfe2646466ab121de3acead70b3",
+      "timed_422": true,
+      "latency_ms": 1.86,
+      "http_status": 200,
+      "outcome": "answer",
+      "mode": "fixture",
+      "started_at": "2026-12-19T10:13:37.627749+00:00"
+    }
+  ],
+  "summary": {
+    "valid_requests": 3,
+    "mean_latency_ms": 1.56,
+    "max_latency_ms": 1.86,
+    "http_errors_valid": 0,
+    "expected_422": 3
+  }
+}

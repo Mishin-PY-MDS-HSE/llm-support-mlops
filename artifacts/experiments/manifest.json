@@ -1,0 +1,8 @@
+{
+  "baseline/metadata.json": "37d7a81db14dd08be16ae827519e38b00f128d05dce57754539c4d8e7f41216b",
+  "baseline/summary.json": "fed890d6b276d555fa75f2510585edc9e7278f585f76019f775a52b2f7074062",
+  "baseline/results.jsonl": "e4ff86d50ad0166f201b00d594ceac65a54d8138e190ab9d206a18f636678f16",
+  "candidate/metadata.json": "cb16941e3b405a8e96e3e51a6d5eb8f16bc79c3c9d2e9aabc3a4aa052e024628",
+  "candidate/summary.json": "64e87ecc7fa01196eb57cff03c993ffc412ee0399eef0f482db182163eef8c5e",
+  "candidate/results.jsonl": "80f41919c6c7a0a7320beb7fb8f546c77316d215bee4c27b4e17bf593a0f60c0"
+}

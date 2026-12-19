@@ -1,0 +1,10 @@
+{
+  "run_id": "af-9ca8e6b9109c2897",
+  "profile": "candidate",
+  "commit": "rc1",
+  "validation_hash": "f291a80f4c7930e0417fd226b291a89b3d905e3fa6239910df659f400736bac5",
+  "scope": "fixture_only",
+  "live_release": false,
+  "passed": 60,
+  "total": 60
+}

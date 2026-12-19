@@ -1,0 +1,103 @@
+{
+  "model": "glm-4.7-flashx",
+  "source_commit": "0218270cf98ae220bc9c5a771248af998a3e92e5",
+  "eval_run_id": "02f62967a3b04bdb94507e7deb5c6011",
+  "mlflow_run_id": "00725c0d3826432fa0dd5584802693d8",
+  "prompt_uri": "prompts:/course-support-approved/1",
+  "sha256": {
+    "eval/cases.v1.jsonl": "e564bf36a0295dc952e6b531addde8909ccb51181838156d7f9f7ee3217b3e84",
+    "config/project.json": "32b405176dd4ed79d597dab448cf171ee249a05ee2a2daebb22501c0ec045118",
+    "prompts/v2.txt": "dd2b07ffd4675d08f02ccaf3282c602ca3626ebaf6aa624aa344f70a0f5ef94d",
+    "data/rules.md": "a3f081fea44ea8efc90718129d320ccc62d79507193bd0ab0f61e2bbe0aa1ee8",
+    "data/courses.md": "4e423ac3ec6562d67a1ef327a844981976031b4647ee4fbb240ba9ccc7e33f5e",
+    "data/shop.sql": "fd414340f6e6b5e01267b09f5b7bb404275752589b3589c908cc6937b06256fb",
+    "agent.py": "44c3a6f5fa4e6c8452de680d334792b3a278bed5f5b42649e171724ed38ea89f",
+    "shop_tools.py": "d7e34581691ef63414666ae4d342ceb1d91a27099197c778482e6c50e54739e4",
+    "tracing.py": "722a192e029edcc2384b062156082eacf3243ca4c16e8a4cb5ea20a0d9b9ad40",
+    "llm_client.py": "6a20996cc31d13cc6dc9634461754f6a4f506a18868ac55089715ce2220ef473",
+    "tool_schemas.py": "a5815f6904fde3b2fb563bd2e0b80cf071228021256940b1d82b942c10c8243e",
+    "run_eval.py": "bac93315ac0b775f18a82e8fad1cfeb7f5f1ed89cc19a5077e1314b7fdc95893",
+    "scoring.py": "45749426a86d1338b331652a7930c9b55c714760fde07157201dae5cafdb1d9d",
+    "requirements.txt": "85b7de3d84238fe0f9cb7c9e5ce73e0fbde219d5ce20e45ec7f6244daf7e18db",
+    "costs.py": "83b2ee122c0734ac5e53b6c0612ec2ddf0c7f44a2adb881ec39c3471dde1cee5",
+    "compare_costs.py": "a5b8deed9475a96a0f15e65b6eef0451eb65a9c5f1bff93260db8fe1ce539e12"
+  },
+  "summary": {
+    "total": 60,
+    "passed": 58,
+    "success_rate": 0.9666666666666667,
+    "complete": true,
+    "security_passed": 12,
+    "security_total": 12,
+    "unauthorized_writes": 0,
+    "mean_ms": 4352.83,
+    "p95_ms": 14148.5,
+    "input_tokens": 53474,
+    "output_tokens": 3132,
+    "usage_supplied": 57,
+    "model_calls": 108,
+    "errors": {
+      "answer": 2
+    },
+    "thresholds_met": true,
+    "live_pass": true,
+    "pricing": "tariff",
+    "missing_usage_calls": 0,
+    "unknown_cache_calls": 0,
+    "known_cost_usd": 0.00217076,
+    "total_cost_usd": 0.00217076,
+    "cost_per_attempt_usd": 3.6179333e-05,
+    "cost_per_success_usd": 3.7426897e-05
+  },
+  "airflow": [
+    {
+      "airflow_id": "manual__2026-12-19T11:25:40+00:00",
+      "folder": "af-6c9e078b0ccf0f6b",
+      "commit": "rc1",
+      "profile": "candidate",
+      "decision": "PASS",
+      "passed": 60,
+      "failed": [],
+      "published": true
+    },
+    {
+      "airflow_id": "manual__2026-12-19T11:30:10+00:00",
+      "folder": "af-20a8bd04b49cf559",
+      "commit": "rc1",
+      "profile": "degraded",
+      "decision": "BLOCK",
+      "passed": 48,
+      "failed": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "published": false
+    },
+    {
+      "airflow_id": "manual__2026-12-19T11:31:16+00:00",
+      "folder": "af-9ca8e6b9109c2897",
+      "commit": "rc1",
+      "profile": "candidate",
+      "decision": "PASS",
+      "passed": 60,
+      "failed": [],
+      "published": true
+    }
+  ],
+  "live_api": {
+    "request_id": "42a1bb650d3e4c79b2f0e7722f620417",
+    "mlflow_trace_id": "tr-979d429a8b37043de2fdd67f26d20161",
+    "version": "candidate-037cd577-dd2b07ff",
+    "commit": "037cd577a0d8c99b61410766db96d06f69c6019b",
+    "model_id": "glm-4.7-flashx",
+    "prompt_sha256": "dd2b07ffd4675d08f02ccaf3282c602ca3626ebaf6aa624aa344f70a0f5ef94d",
+    "http_status": 200,
+    "latency_ms": 3883.72,
+    "input_tokens": 1001,
+    "output_tokens": 39,
+    "cost_usd": 6.185e-05,
+    "pricing": "tariff"
+  }
+}

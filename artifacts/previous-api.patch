@@ -1,0 +1,56 @@
+--- a/app/main.py
++++ b/app/main.py
+@@ -9,7 +9,7 @@
+ from datetime import datetime, timezone
+ from pathlib import Path
+ from threading import Lock
+-from time import time_ns, perf_counter_ns
++from time import time_ns
+ from uuid import uuid4
+ 
+ from dotenv import dotenv_values
+@@ -151,17 +151,6 @@
+ 
+     app = FastAPI(title="Поддержка магазина онлайн-курсов", version="1.0", lifespan=lifespan)
+ 
+-    @app.middleware("http")
+-    async def start_timer(request: Request, call_next):
+-        # Валидация тела выполняется до входа в обработчик /ask.
+-        request.state.started_ns = perf_counter_ns()
+-        request.state.received = datetime.now(timezone.utc).isoformat()
+-        return await call_next(request)
+-
+-    def error_timing(request):
+-        return dict(started_at=request.state.received,
+-                    latency_ms=round((perf_counter_ns() - request.state.started_ns) / 1e6, 3))
+-
+     def record(row):
+         row.update(commit=commit, version=version, api_mode=mode)
+         try:
+@@ -180,7 +169,7 @@
+         # Стандартный ответ FastAPI может повторять введённый email.
+         return failure(422, "Передайте одно поле question со строкой от 1 до 2000 символов без пустых запросов.",
+                        dict(request_id=uuid4().hex, status="invalid_input", steps=0,
+-                            **error_timing(request)))
++                            started_at=datetime.now(timezone.utc).isoformat()))
+ 
+     @app.get("/health", summary="Готовность базы и локальной конфигурации")
+     def health():
+@@ -195,7 +184,7 @@
+ 
+     @app.post("/ask", response_model=Answer, summary="Обработать одно обращение",
+               responses={n: {"model": Failure} for n in (422, 502, 503, 504)})
+-    def ask(body: Question, request: Request):
++    def ask(body: Question):
+         timed = TimedClient(app.state.client)
+         start = time_ns()
+         try:
+@@ -206,7 +195,7 @@
+         except (sqlite3.Error, OSError):
+             return failure(503, "Магазин временно недоступен.",
+                            dict(request_id=uuid4().hex, status="unavailable", steps=len(timed.intervals),
+-                                **error_timing(request)))
++                                started_at=datetime.now(timezone.utc).isoformat()))
+         end = time_ns()
+         row = result["trace"]
+         row["llm_ms"] = [round((b-a)/1e6, 3) for a, b, _ in timed.intervals]

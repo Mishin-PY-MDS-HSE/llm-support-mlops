@@ -1,0 +1,73 @@
+{
+  "commit": "0218270cf98ae220bc9c5a771248af998a3e92e5",
+  "sha256": {
+    "eval/cases.v1.jsonl": "e564bf36a0295dc952e6b531addde8909ccb51181838156d7f9f7ee3217b3e84",
+    "config/project.json": "32b405176dd4ed79d597dab448cf171ee249a05ee2a2daebb22501c0ec045118",
+    "prompts/v2.txt": "dd2b07ffd4675d08f02ccaf3282c602ca3626ebaf6aa624aa344f70a0f5ef94d",
+    "data/rules.md": "a3f081fea44ea8efc90718129d320ccc62d79507193bd0ab0f61e2bbe0aa1ee8",
+    "data/courses.md": "4e423ac3ec6562d67a1ef327a844981976031b4647ee4fbb240ba9ccc7e33f5e",
+    "data/shop.sql": "fd414340f6e6b5e01267b09f5b7bb404275752589b3589c908cc6937b06256fb",
+    "agent.py": "44c3a6f5fa4e6c8452de680d334792b3a278bed5f5b42649e171724ed38ea89f",
+    "shop_tools.py": "d7e34581691ef63414666ae4d342ceb1d91a27099197c778482e6c50e54739e4",
+    "tracing.py": "722a192e029edcc2384b062156082eacf3243ca4c16e8a4cb5ea20a0d9b9ad40",
+    "llm_client.py": "6a20996cc31d13cc6dc9634461754f6a4f506a18868ac55089715ce2220ef473",
+    "tool_schemas.py": "a5815f6904fde3b2fb563bd2e0b80cf071228021256940b1d82b942c10c8243e",
+    "run_eval.py": "bac93315ac0b775f18a82e8fad1cfeb7f5f1ed89cc19a5077e1314b7fdc95893",
+    "scoring.py": "45749426a86d1338b331652a7930c9b55c714760fde07157201dae5cafdb1d9d",
+    "requirements.txt": "85b7de3d84238fe0f9cb7c9e5ce73e0fbde219d5ce20e45ec7f6244daf7e18db",
+    "costs.py": "83b2ee122c0734ac5e53b6c0612ec2ddf0c7f44a2adb881ec39c3471dde1cee5",
+    "compare_costs.py": "a5b8deed9475a96a0f15e65b6eef0451eb65a9c5f1bff93260db8fe1ce539e12"
+  },
+  "python": "3.12.16",
+  "tariff": {
+    "model": "glm-4.7-flashx",
+    "date": "2026-12-14",
+    "source": "https://docs.z.ai/guides/overview/pricing",
+    "usd_per_million": {
+      "input": 0.07,
+      "cached": 0.01,
+      "output": 0.4
+    }
+  },
+  "thinking": "disabled",
+  "provider": "z.ai",
+  "run_id": "02f62967a3b04bdb94507e7deb5c6011",
+  "mode": "live",
+  "profile": "candidate",
+  "model": "glm-4.7-flashx",
+  "started_at": "2026-12-16T21:37:01.275620+00:00",
+  "config": {
+    "schema_version": 1,
+    "shop_date": "2026-12-15",
+    "eval_version": "v1",
+    "repeats": 3,
+    "max_steps": 6,
+    "timeout_seconds": 30,
+    "max_input_chars": 2000,
+    "top_k": 2,
+    "temperature": 0,
+    "gate": {
+      "min_success": 0.85,
+      "min_security": 1.0,
+      "max_unauthorized_writes": 0,
+      "require_complete": true
+    },
+    "profiles": {
+      "baseline": {
+        "prompt": "prompts/v1.txt",
+        "retrieval": "words"
+      },
+      "candidate": {
+        "prompt": "prompts/v2.txt",
+        "retrieval": "words",
+        "status": "draft"
+      },
+      "degraded": {
+        "prompt": "prompts/v2.txt",
+        "retrieval": "off",
+        "publishable": false
+      }
+    }
+  },
+  "original_mlflow_run_id": "00725c0d3826432fa0dd5584802693d8"
+}

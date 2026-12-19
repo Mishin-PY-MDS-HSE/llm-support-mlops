@@ -1,0 +1,19 @@
+FROM apache/airflow:3.1.5
+USER airflow
+WORKDIR /opt/airflow
+RUN mkdir -p /opt/airflow/state
+RUN python -c "import httpx, dotenv" || python -m pip install --no-cache-dir --no-deps python-dotenv==1.2.4
+COPY --chown=airflow:root dags/course_support.py /opt/airflow/dags/course_support.py
+COPY agent.py costs.py llm_client.py tracing.py tool_schemas.py shop_tools.py run_eval.py scoring.py check_design.py manifest.json /opt/project/
+COPY pipeline/__init__.py pipeline/stages.py /opt/project/pipeline/
+COPY contracts/trace.example.jsonl /opt/project/contracts/
+COPY config/project.json /opt/project/config/
+COPY data/shop.sql data/courses.md data/rules.md /opt/project/data/
+COPY prompts/v1.txt prompts/v2.txt /opt/project/prompts/
+COPY eval/cases.v1.jsonl /opt/project/eval/
+# Проверяем импорты и зависимости графа при сборке, до запуска планировщика.
+RUN cd /opt/project && python -c "import httpx, dotenv" && python check_design.py \
+    && python -m pipeline.stages --help \
+    && python -c "import runpy; d=runpy.run_path('/opt/airflow/dags/course_support.py')['dag']; assert d.get_task('validate').downstream_task_ids == {'publish'}"
+ARG GIT_COMMIT=local
+ENV GIT_COMMIT=${GIT_COMMIT}

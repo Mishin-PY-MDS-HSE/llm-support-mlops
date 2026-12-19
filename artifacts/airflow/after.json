@@ -1,0 +1,118 @@
+[
+  {
+    "run": "manual__2026-12-19T11:25:40+00:00",
+    "folder": "af-6c9e078b0ccf0f6b",
+    "tasks": {
+      "evaluate": [
+        "success",
+        1
+      ],
+      "prepare": [
+        "success",
+        1
+      ],
+      "publish": [
+        "success",
+        1
+      ],
+      "validate": [
+        "success",
+        1
+      ]
+    },
+    "sha256_mtime_ns": {
+      "prepare.json": [
+        "c0e0a8fca32e426063d6d0c5fd2b33cd7a768455e301bd1b9a1bbefaff3c49b7",
+        1797679549305170100
+      ],
+      "evaluate.json": [
+        "6cf35501d888d225c82ddffa022e20f31b1550484b17832ebbdae1173f3fdd57",
+        1797679550455154900
+      ],
+      "validate.json": [
+        "42e48adaa8ab8a848b69c3006fe0edea4f824e1368bb31d578ec9546f6585d1d",
+        1797679551393174200
+      ],
+      "publish.json": [
+        "b075a4ae6959974cf35f298602209866267667764d28477df864ae43d5297b9a",
+        1797679552453219500
+      ]
+    }
+  },
+  {
+    "run": "manual__2026-12-19T11:30:10+00:00",
+    "folder": "af-20a8bd04b49cf559",
+    "tasks": {
+      "evaluate": [
+        "success",
+        1
+      ],
+      "prepare": [
+        "success",
+        1
+      ],
+      "publish": [
+        "upstream_failed",
+        0
+      ],
+      "validate": [
+        "failed",
+        1
+      ]
+    },
+    "sha256_mtime_ns": {
+      "prepare.json": [
+        "7a3dcb0163cf28b9c137fb2bbaa5170f4043cd5acfc2a1887b3f9301690554e6",
+        1797679814990426600
+      ],
+      "evaluate.json": [
+        "3d03beeb8edf4334acba23855a82eea84d0a7286f317fd1feff022d8ae18f22c",
+        1797679815564827000
+      ],
+      "validate.json": [
+        "38063f090b1578501bce09c149e32224acfc311776276cb2fe6b7a5519befc3a",
+        1797679816540969100
+      ]
+    }
+  },
+  {
+    "run": "manual__2026-12-19T11:31:16+00:00",
+    "folder": "af-9ca8e6b9109c2897",
+    "tasks": {
+      "evaluate": [
+        "success",
+        1
+      ],
+      "prepare": [
+        "success",
+        1
+      ],
+      "publish": [
+        "success",
+        2
+      ],
+      "validate": [
+        "success",
+        1
+      ]
+    },
+    "sha256_mtime_ns": {
+      "prepare.json": [
+        "6af37082e5ce4bead590489bb55a15f68e31861453d9e8f1fa06f5b982b5cffb",
+        1797679878730011300
+      ],
+      "evaluate.json": [
+        "aa2bcce147e524a78ab38f423378ac8f2002398d47935dbd5b5e3a71e81bd919",
+        1797679880065791100
+      ],
+      "validate.json": [
+        "7f220df77cbbc5dcac715170d7dabd33ee23f208a0de537b8c5718bf6eba493d",
+        1797679880802646700
+      ],
+      "publish.json": [
+        "db07e99a267c48f8bc440b784f69d090ae60589f7dca6e76b4cf3a7ab2ef6956",
+        1797679881913712900
+      ]
+    }
+  }
+]

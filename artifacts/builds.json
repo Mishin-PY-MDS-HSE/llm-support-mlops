@@ -1,0 +1,24 @@
+{
+  "adapted": {
+    "llm_client.py": "e0d286333d67540eb491ac641d95444508e45875233bff5e855e4288914a72fb",
+    "run_eval.py": "3a9deda3e755b2f683edf8cd7ee0170b3d1690b57bfaa05d980d5a8e404ba010",
+    "scoring.py": "30dfa84fe20683a89242f89862d7843f16f1bad2f88d6e811c09121fcdf1c592",
+    "compare_costs.py": "340e2198e7b63942ebc369a31ad61fdf3d7379e145867d857be8b73838bfd141",
+    "agent.py": "accb7e33e4b9b5824981deba69283acc86b960df6fea3efbd2db47bf5c4c68ac"
+  },
+  "current": "4653728a9fa8a6ef6ffe913f629a16b607f356b264072d8d756b3f63ad8fd489",
+  "previous": "848c5d03f62b99bf7401c01c95e5d70d10ca0e58cc7a339c57ec462c9c4fe389",
+  "patch": "d5a7f16760fcf47af4b83596191674754b38d4fe0413de852a11288c0eb3847c",
+  "shared": {
+    "app/observation.py": "51da3276170c24e6413aea720d86d159993f4f9308426ac6d3fd8ea236cbc350",
+    "app/__init__.py": "0adabf305e141c447178043c91248c373659376750ca1e0660c2b57ffa6c89f1",
+    "prompts/v1.txt": "a2add123bd4791847fbfa8f5e172c8f3c0ff72ae8296e52084a4c58f0c1f7436"
+  },
+  "archived": {
+    "llm_client.py": "6a20996cc31d13cc6dc9634461754f6a4f506a18868ac55089715ce2220ef473",
+    "run_eval.py": "bac93315ac0b775f18a82e8fad1cfeb7f5f1ed89cc19a5077e1314b7fdc95893",
+    "scoring.py": "45749426a86d1338b331652a7930c9b55c714760fde07157201dae5cafdb1d9d",
+    "compare_costs.py": "a5b8deed9475a96a0f15e65b6eef0451eb65a9c5f1bff93260db8fe1ce539e12",
+    "agent.py": "44c3a6f5fa4e6c8452de680d334792b3a278bed5f5b42649e171724ed38ea89f"
+  }
+}

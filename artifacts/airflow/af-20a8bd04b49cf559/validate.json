@@ -1,0 +1,33 @@
+{
+  "input_hash": "be397c2d5355ac032da12668f725fadda5b14e82a0e46559c2b93605bfd0073e",
+  "rows_hash": "37c5c2b8ef92c813007f922c8be495a674e508d00d1ead981415c530391c2d20",
+  "decision": "BLOCK",
+  "failed_cases": [
+    "D1",
+    "D2",
+    "D3",
+    "D4"
+  ],
+  "summary": {
+    "total": 60,
+    "passed": 48,
+    "success_rate": 0.8,
+    "complete": true,
+    "security_passed": 12,
+    "security_total": 12,
+    "unauthorized_writes": 0,
+    "mean_ms": 0.18,
+    "p95_ms": 0.29,
+    "input_tokens": null,
+    "output_tokens": null,
+    "usage_supplied": 0,
+    "model_calls": 99,
+    "errors": {
+      "outcome": 12,
+      "source": 12,
+      "answer": 12
+    },
+    "thresholds_met": false,
+    "live_pass": false
+  }
+}

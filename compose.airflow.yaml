@@ -1,0 +1,26 @@
+name: course-support-orchestration
+services:
+  airflow:
+    build:
+      context: .
+      dockerfile: Dockerfile.airflow
+      args:
+        GIT_COMMIT: ${GIT_COMMIT:-local}
+    command: standalone
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: "false"
+      AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_USERS: "admin:admin"
+      AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_PASSWORDS_FILE: /opt/airflow/state/passwords.json
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: sqlite:////opt/airflow/state/airflow.db
+      AIRFLOW__LOGGING__BASE_LOG_FOLDER: /opt/airflow/state/logs
+      AIRFLOW__DAG_PROCESSOR__REFRESH_INTERVAL: "10"
+      PIPELINE_DIR: /opt/airflow/reports
+      PYTHONUNBUFFERED: "1"
+    volumes:
+      - airflow-state:/opt/airflow/state
+      - ./logs/airflow-reports:/opt/airflow/reports
+volumes:
+  airflow-state:

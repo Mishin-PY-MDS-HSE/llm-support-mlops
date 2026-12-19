@@ -1,0 +1,46 @@
+name: Course support CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      API_MODE: fixture
+      MODEL_MODE: fixture
+      API_MLFLOW: "0"
+      MLFLOW_DISABLE_AGENT_HINT: "1"
+      MLFLOW_DISABLE_TELEMETRY: "true"
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: |
+            requirements-api.txt
+            requirements-ci.txt
+      - name: Установка зависимостей
+        run: |
+          python -m pip install --timeout 120 -r requirements-ci.txt
+          python -m pip check
+      - name: Проверка исходных данных и конфигурации
+        run: python check_design.py
+      - name: Тесты агента, API и оценщика
+        run: python -m pytest -q
+      - name: Проверка порогов и контрольного ухудшения
+        run: python -m pipeline.quality_gate --verify
+      - name: Проверка отката через HTTP
+        run: python rollback_demo.py
+      - name: Сборка Docker и HTTP smoke-test
+        run: python docker_check.py

@@ -1,0 +1,13 @@
+.env
+glm_api*.txt
+.venv/
+__pycache__/
+*.db*
+mlruns/
+mlartifacts/
+logs/
+
+*.docx
+check_hse.py
+
+.pytest_cache/

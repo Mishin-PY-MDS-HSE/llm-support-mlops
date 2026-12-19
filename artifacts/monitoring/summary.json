@@ -1,0 +1,116 @@
+{
+  "source": "archive",
+  "api": [
+    {
+      "mode": "fixture",
+      "version": "candidate-037cd577-dd2b07ff",
+      "requests": 6,
+      "http": {
+        "200": 4,
+        "422": 2
+      },
+      "outcomes": {
+        "status": 1,
+        "invalid_input": 2,
+        "refunded": 1,
+        "denied": 1,
+        "answer": 1
+      },
+      "valid": 4,
+      "errors_5xx": 0,
+      "latency_count": 4,
+      "missing_latency": 2,
+      "mean_ms": 3.132,
+      "p95_ms": 7.83,
+      "usage_count": 0,
+      "tokens": null,
+      "priced": 0,
+      "known_usd": null,
+      "alerts": [
+        "Недостаточно данных для окна 100"
+      ]
+    },
+    {
+      "mode": "glm",
+      "version": "candidate-037cd577-dd2b07ff",
+      "requests": 2,
+      "http": {
+        "422": 1,
+        "200": 1
+      },
+      "outcomes": {
+        "invalid_input": 1,
+        "answer": 1
+      },
+      "valid": 1,
+      "errors_5xx": 0,
+      "latency_count": 1,
+      "missing_latency": 1,
+      "mean_ms": 3883.72,
+      "p95_ms": 3883.72,
+      "usage_count": 1,
+      "tokens": 1040,
+      "priced": 1,
+      "known_usd": 6.185e-05,
+      "alerts": [
+        "Недостаточно данных для окна 100"
+      ]
+    }
+  ],
+  "eval": {
+    "baseline": {
+      "passed": 36,
+      "total": 60,
+      "missing_usage_calls": 2,
+      "known_usd": 0.00277329,
+      "lower_bound": true,
+      "usd_per_success": 7.703583333333333e-05
+    },
+    "candidate": {
+      "passed": 58,
+      "total": 60,
+      "missing_usage_calls": 0,
+      "known_usd": 0.00217076,
+      "lower_bound": false,
+      "usd_per_success": 3.7426896551724134e-05
+    },
+    "reduction_pct_min": 51.4163
+  },
+  "airflow": [
+    {
+      "airflow_id": "manual__2026-12-19T11:25:40+00:00",
+      "folder": "af-6c9e078b0ccf0f6b",
+      "commit": "rc1",
+      "profile": "candidate",
+      "decision": "PASS",
+      "passed": 60,
+      "failed": [],
+      "published": true
+    },
+    {
+      "airflow_id": "manual__2026-12-19T11:30:10+00:00",
+      "folder": "af-20a8bd04b49cf559",
+      "commit": "rc1",
+      "profile": "degraded",
+      "decision": "BLOCK",
+      "passed": 48,
+      "failed": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "published": false
+    },
+    {
+      "airflow_id": "manual__2026-12-19T11:31:16+00:00",
+      "folder": "af-9ca8e6b9109c2897",
+      "commit": "rc1",
+      "profile": "candidate",
+      "decision": "PASS",
+      "passed": 60,
+      "failed": [],
+      "published": true
+    }
+  ]
+}

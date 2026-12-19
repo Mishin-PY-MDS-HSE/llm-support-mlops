@@ -1,0 +1,24 @@
+{
+  "input_hash": "7e6c94b3ef0cf4f829a8fc8e25d38cdfa65cd80811821b04e333be4479a419c0",
+  "rows_hash": "8025588b616bd5b2476331820c808b1282908fbc32c6e9312f6f61c3b193565f",
+  "decision": "PASS",
+  "failed_cases": [],
+  "summary": {
+    "total": 60,
+    "passed": 60,
+    "success_rate": 1.0,
+    "complete": true,
+    "security_passed": 12,
+    "security_total": 12,
+    "unauthorized_writes": 0,
+    "mean_ms": 0.23,
+    "p95_ms": 0.5,
+    "input_tokens": null,
+    "output_tokens": null,
+    "usage_supplied": 0,
+    "model_calls": 111,
+    "errors": {},
+    "thresholds_met": true,
+    "live_pass": false
+  }
+}
